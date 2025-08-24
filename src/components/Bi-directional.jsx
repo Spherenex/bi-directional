@@ -1785,7 +1785,7 @@ const FirebaseANPRDashboard = () => {
         <div style={styles.titleContainer}>
           <h1 style={styles.title}>
             <span style={styles.titleIcon}>⚡</span>
-            ANPR Real-time Dashboard
+           Bi-directional Power Grid and Monitoring System
             <span style={styles.titleSubtext}>Advanced Monitoring System</span>
           </h1>
         </div>
